@@ -74,6 +74,13 @@ The application uses secure random keys for:
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
+   👩‍🎓 Student Info
+Name: Amanpreet Kaur
+Course: MTM6407 – Web Development IV
+Assignment: Headless CMS Review Site
+Professor: Mervat Mustafa
+Semester: Summer 2025
+
 ## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is open source and available under the (LICENSE).
