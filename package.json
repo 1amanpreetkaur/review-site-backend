@@ -1,0 +1,16 @@
+{
+  "name": "review-site-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "develop": "strapi develop"
+  },
+  "dependencies": {
+    "@strapi/strapi": "^4.20.0",
+    "better-sqlite3": "^12.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^5.3.4",
+    "styled-components": "^5.3.11"
+  }
+}
